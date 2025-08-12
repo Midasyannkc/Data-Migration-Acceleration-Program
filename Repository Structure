@@ -1,0 +1,30 @@
+database-migration-accelerator/
+├── README.md
+├── LICENSE
+├── .github/
+│   ├── workflows/
+│   │   ├── assessment-pipeline.yml
+│   │   └── migration-validation.yml
+│   └── ISSUE_TEMPLATE/
+├── docs/
+│   ├── architecture/
+│   ├── playbooks/
+│   ├── customer-guides/
+│   └── partner-resources/
+├── tools/
+│   ├── assessment/
+│   ├── migration-scripts/
+│   ├── validation/
+│   └── roi-calculator/
+├── templates/
+│   ├── cloudformation/
+│   ├── terraform/
+│   └── project-templates/
+├── examples/
+│   ├── oracle-to-aurora/
+│   ├── sqlserver-to-rds/
+│   └── mongodb-to-documentdb/
+└── tests/
+    ├── unit/
+    ├── integration/
+    └── validation/
