@@ -1,0 +1,4 @@
+git clone https://github.com/aws-specialist-team/database-migration-accelerator.git
+cd database-migration-accelerator
+pip install -r requirements.txt
+python setup.py install
